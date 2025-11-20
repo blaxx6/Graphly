@@ -20,4 +20,7 @@ temp_data.csv
 .env
 secrets/
 *.log
-EOF
+EOFvenv/
+.venv/
+temp_data.csv
+.DS_Store
